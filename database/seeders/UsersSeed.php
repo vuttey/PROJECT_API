@@ -16,20 +16,22 @@ class UsersSeed extends Seeder
     {
         DB::table('users')->truncate();
         DB::table('users')->insert([
-                [
-                    'name' => 'admin',
-                    'email' => 'admin@mail.com',
-                    'password' =>  Hash::make('12345678'),
-                    'staff_id' => 1,
-                ],
-                [
-                    'name' => 'sale',
-                    'email' => 'sale@mail.com',
-                    'password' =>  Hash::make('12345678'),
-                    'staff_id' => 2,
-                ]
-            ]
-        );
-        //
+            [
+                'name' => 'admin',
+                'email' => 'admin@mail.com',
+                'password' => Hash::make('12345678'),
+                'staff_id' => 1,
+                'created_at' => now(),
+                'updated_at' => null,
+            ],
+            [
+                'name' => 'sale',
+                'email' => 'sale@mail.com',
+                'password' => Hash::make('12345678'),
+                'staff_id' => 2,
+                'created_at' => now(),
+                'updated_at' => null,
+            ],
+        ]);
     }
 }

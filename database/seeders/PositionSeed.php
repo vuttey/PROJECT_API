@@ -15,18 +15,34 @@ class PositionSeed extends Seeder
     {
         DB::table('position')->truncate();
         DB::table('position')->insert([
-                [
-                    'branch_id' => '1',
-                    'name' => 'admin',
-                    'description' => 'use for admin',
-                ],
-                [
-                    'branch_id' => '1',
-                    'name' => 'sale',
-                    'description' => 'use for sale',
-                ]
-            ]
-        );
-        //
+            [
+                'branch_id' => 1,
+                'name' => 'Manager',
+                'description' => 'Oversees operations and staff.',
+                'created_at' => now(),
+                'updated_at' => null,
+            ],
+            [
+                'branch_id' => 1,
+                'name' => 'Cashier',
+                'description' => 'Handles customer payments and billing.',
+                'created_at' => now(),
+                'updated_at' => null,
+            ],
+            [
+                'branch_id' => 2,
+                'name' => 'Supervisor',
+                'description' => 'Manages daily activities and workflow.',
+                'created_at' => now(),
+                'updated_at' => null,
+            ],
+            [
+                'branch_id' => 3,
+                'name' => 'Security',
+                'description' => 'Ensures safety and security of the premises.',
+                'created_at' => now(),
+                'updated_at' => null,
+            ],
+        ]);
     }
 }

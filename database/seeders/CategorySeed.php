@@ -17,15 +17,18 @@ class CategorySeed extends Seeder
         DB::table('category')->truncate();
         DB::table('category')->insert([
                 [
-                    'name' => 'Drink',
-                    'description' => 'Drink',
+                    'name' => 'Beverages',
+                    'description' => 'All kinds of drinkable products such as tea, coffee, juice, and soft drinks.',
                 ],
                 [
-                    'name' => 'FastFood',
-                    'description' => 'FastFood',
+                    'name' => 'Snacks',
+                    'description' => 'All types of quick bites including chips, pastries, cookies, and light food items.',
+                ],
+                [
+                    'name' => 'Desserts',
+                    'description' => 'Sweet treats such as cakes, puddings, ice creams, and other after-meal delights.',
                 ]
             ]
         );
-        //
     }
 }

@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\Invoice;
 use App\Models\User;
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -20,6 +21,8 @@ class DatabaseSeeder extends Seeder
             UsersSeed::class,
             CategorySeed::class,
             ProductSeed::class,
+            InvoiceSeed::class,
+            InvoiceItemSeed::class,
         ]);
     }
 }
