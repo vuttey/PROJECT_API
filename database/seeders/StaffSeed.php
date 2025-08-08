@@ -18,11 +18,11 @@ class StaffSeed extends Seeder
             [
                 'id' => 1,
                 'position_id' => 1,
-                'name' => 'Keo Mengkheang',
+                'name' => 'John Doe',
                 'gender' => 'male',
                 'dob' => '2000-10-10',
                 'pob' => 'Phnom Penh',
-                'address' => 'No.12, Street 200, Phnom Penh',
+                'address' => 'Street 1004, Phnom Penh',
                 'phone' => '010100000',
                 'nation_id_card' => 'ID000000001',
                 'created_at' => now(),
@@ -31,7 +31,7 @@ class StaffSeed extends Seeder
             [
                 'id' => 2,
                 'position_id' => 2,
-                'name' => 'Chan Sreyneang',
+                'name' => 'Sokha Srey',
                 'gender' => 'female',
                 'dob' => '2000-10-10',
                 'pob' => 'Siem Reap',
@@ -44,7 +44,7 @@ class StaffSeed extends Seeder
             [
                 'id' => 3,
                 'position_id' => 3,
-                'name' => 'Phan Narith',
+                'name' => 'Sok Veasna',
                 'gender' => 'male',
                 'dob' => '2000-10-10',
                 'pob' => 'Battambang',
